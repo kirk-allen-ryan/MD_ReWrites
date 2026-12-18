@@ -124,6 +124,11 @@ A reviewer reconciles the interview, work samples, demonstrations and authorized
 
 The candidate controls release. Each shared version states its scope and any required areas left unassessed. A candidate may withhold a report. Neither party may silently edit a signed assessment while retaining its original attestation.
 
+For a detailed discussion of applicant protections, factual reconciliation,
+observed candor, the preservation of disagreement, and the independent
+value of assessment to the applicant, see
+[The Right of Reply](Right_of_Reply.md).
+
 ## What the system can responsibly say
 
 Each material claim would carry a source, date, scope, reviewer and verification status. Several types of evidence may support one claim. A conflict remains visible until resolved.
