@@ -221,3 +221,11 @@ Useful contributions include assessment scenarios, ways to challenge an unsuppor
 Please use synthetic material in public discussions. Keep applicant records, employer-confidential files and personal interview transcripts out of issues and pull requests.
 
 The most useful early result may be discovering which questions a hiring director can safely stop asking, and which ones finally deserve the time.
+
+
+## Project documentation
+
+| Document | Description |
+| --- | --- |
+| [The Right of Reply](Right_of_Reply.md) | Applicant protections, procedural fairness, professional reflection and the preservation of disagreement. |
+| [Sample Candidate Assessment](Sample_Candidate_Assessment.md) | An exploratory assessment of an actual candidate, including examination of professional evidence, adverse findings, the applicant's response and supplemental conclusions. |
