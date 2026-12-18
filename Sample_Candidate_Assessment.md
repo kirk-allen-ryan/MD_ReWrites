@@ -95,7 +95,7 @@ Several significant accomplishments arose from independently identified operatio
 
 The candidate is an experienced clinical laboratory professional whose career has expanded into information systems implementation, application development, clinical research informatics, process engineering and applied analytics.
 
-The most distinctive capability observed is the identification and independent investigation of operational problems that cross conventional departmental and technical boundaries.
+The most distinctive capability observed is the identification and independent investigation of operational problems that cross conventional departmental and technical boundaries. Historical work samples establish that the candidate's interest in systems design, automated evaluation and human-centered workflow engineering preceded his formal transition into information technology.
 
 The candidate has worked extensively in resource-constrained healthcare environments.
 
@@ -428,6 +428,44 @@ The project demonstrates independent research question generation informed by pr
 It also provides evidence of awareness that presentation and information architecture can influence clinical interpretation.
 
 The project remains a research proposal. Completed investigation and validated findings are not claimed.
+
+---
+
+### 4.8 Instrument operator competency assessment
+
+**Domain:** Clinical competency evaluation, instructional design and laboratory quality assurance
+
+**Artifact date:** 2014
+
+While working in laboratory operations, the candidate developed an Excel/VBA application supporting operator training and competency assessment for an automated urinalysis platform.
+
+The application extended the utility of an existing manufacturer-supplied library of 50 archived microscopic examinations, which operators could load into the instrument's native software for practice.
+
+The candidate developed an accompanying assessment system incorporating:
+
+- A reference database containing 1,250 microscopic observations.
+- Randomized assignment of three examinations from separate selection pools.
+- Controlled result-entry vocabularies.
+- Automated comparison of operator observations against reference results.
+- Differential feedback distinguishing exact agreement from potential detection discrepancies.
+- Preservation of paired operator and reference results.
+- Documentation of procedural competency, assessment methods, trainer identity and timestamps.
+
+The application reserved interpretation of certain discrepancies for human review.
+
+#### Assessment significance
+
+The artifact provides historical evidence of an interest in assessment methodology, human factors, information architecture and the complementary roles of automation and professional judgment.
+
+Its development predates the candidate's formal transition into laboratory information systems.
+
+The conceptual continuity between this application, subsequent clinical compliance automation and the proposed Candid_ATE methodology warrants particular attention.
+
+#### Evidence limitations
+
+The original workbook, formulas and VBA source code were available for examination. The provenance of the reference classifications, historical deployment status and formal validation procedures remain unverified.
+
+**Finding:** Artifact-supported evidence of independent application design and assessment engineering originating in clinical practice.
 
 ---
 
